@@ -1,0 +1,11 @@
+.gradient-btn {
+  background: linear-gradient(90deg, #7c3aed, #5b57ff);
+  color: white;
+  border: none;
+}
+
+.page-active {
+  background: linear-gradient(90deg, #7c3aed, #5b57ff);
+  color: white;
+  border: none;
+}
